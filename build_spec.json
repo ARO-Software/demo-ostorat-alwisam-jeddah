@@ -1,0 +1,21 @@
+{
+  "id": "ChIJbaIKRwnRwxUR6vCDfEVb4cE",
+  "name": "اسطورة الوسام",
+  "slug": "ostorat-alwisam-jeddah",
+  "whatsapp": "966543036641",
+  "phone": "+966 54 303 6641",
+  "category": "jewelry store",
+  "address": "Al Makarunah Rd, Mishrifah, Jeddah 23336, Saudi Arabia",
+  "rating": 4.8,
+  "reviews": 133,
+  "area": "jeddah-banimalik",
+  "maps_url": "https://maps.google.com/?cid=13970547873079881962&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "lat": 21.5432165,
+  "lng": 39.1965448,
+  "map_embed": "https://maps.google.com/maps?q=21.5432165,39.1965448&z=17&hl=ar&output=embed",
+  "n_photos": 5,
+  "city": "saudi",
+  "lang": "ar",
+  "repo": "demo-ostorat-alwisam-jeddah",
+  "demo_url": "https://aro-software.github.io/demo-ostorat-alwisam-jeddah/"
+}
